@@ -40,3 +40,40 @@ a {
     color-scheme: dark;
   }
 }
+
+/* CRM layout helpers */
+.crm-sider {
+  position: relative;
+}
+
+/* Keep menu labels readable on narrow widths */
+.crm-sider .ant-menu-title-content {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Center icons when sider menu is collapsed */
+.crm-sider .ant-menu-inline-collapsed > .ant-menu-item,
+.crm-sider .ant-menu-inline-collapsed > .ant-menu-submenu > .ant-menu-submenu-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-inline: 0 !important;
+}
+.crm-sider .ant-menu-inline-collapsed .ant-menu-item-icon,
+.crm-sider .ant-menu-inline-collapsed .ant-menu-submenu-title .ant-menu-item-icon {
+  margin-inline-end: 0 !important;
+}
+
+/* Make Tabs able to fill available height when parent is flex */
+.crm-flex-tabs {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+.crm-flex-tabs > .ant-tabs-content-holder {
+  flex: 1;
+  min-height: 0;
+}
